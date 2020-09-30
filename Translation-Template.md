@@ -7,7 +7,7 @@ If you are a .NET developer, you can also create a copy of **Resources.resx** (i
 
 For a translation is just a copy of the whole table below (with name and translation column necessary) necessary:
 
-|  Name (mandatory)  |  English Text  |  Translation (mandatory)  |  Area   |
+|  Name (mandatory)  |  English Text  |  Translation  |  Area   |
 | --- | --- | --- | --- |
 |  AboutAuthor  |  Author  |    |  About Dialog |
 |  AboutCloseButton  |  Close  |    |  About Dialog |
@@ -42,7 +42,7 @@ For a translation is just a copy of the whole table below (with name and transla
 |  DialogLabelNew  |  New File to Extract  |    |  Dialog Message or Text Composition |
 |  DialogLabelSize  |  Size:  |    |  Dialog Message or Text Composition |
 |  DialogLoadFailure  |  The file could not be loaded.\n{0}\nError Message: {1}  |    |  Dialog Message or Text Composition |
-|  DialogLoadFilter  |  All Office Formats|*.docx;*.dotx;*.docm;*.dotm;*.xlsx;*.xlsm;*.xlsb;*.xltx;*.xltm;*.pptx;*.pptm;*.potx;*.potm;*.ppsx;*.ppsm|Word documents|*.docx;*.dotx;*.docm;*.dotm|Excel documents|*.xlsx;*.xlsm;*.xlsb;*.xltx;*.xltm|PowerPoint documents|*.pptx;*.pptm;*.potx;*.potm;*.ppsx;*.ppsm|Common Archive Formats|*.zip;*.7z;*.rar;*.bzip2,*.gz;*.tar;*.cab;*.chm;*.lzh;*.iso|All files|*.*  |    |  Dialog Message or Text Composition |
+|  DialogLoadFilter  |  All Office Formats\|*.docx;*.dotx;*.docm;*.dotm;*.xlsx;*.xlsm;*.xlsb;*.xltx;*.xltm;*.pptx;*.pptm;*.potx;*.potm;*.ppsx;*.ppsm\|Word documents\|*.docx;*.dotx;*.docm;*.dotm\|Excel documents\|*.xlsx;*.xlsm;*.xlsb;*.xltx;*.xltm\|PowerPoint documents\|*.pptx;*.pptm;*.potx;*.potm;*.ppsx;*.ppsm\|Common Archive Formats\|*.zip;*.7z;*.rar;*.bzip2,*.gz;*.tar;*.cab;*.chm;*.lzh;*.iso\|All files\|*.*  |    |  Dialog Message or Text Composition |
 |  DialogLoadTitle  |  Select Office Document...  |    |  Dialog Message or Text Composition |
 |  DialogMissingChangelog  |  The change log '{0}' was not found.  |    |  Dialog Message or Text Composition |
 |  DialogMissingChangelogTitle  |  Changelog not found  |    |  Dialog Message or Text Composition |
