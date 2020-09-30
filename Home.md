@@ -1,1 +1,1 @@
-Welcome to the Media-Extractor wiki!
+Currently, there is only an Article about the application translation: [Translation Article](https://github.com/rabanti-github/Media-Extractor/wiki/Translation-Template)
