@@ -44,7 +44,7 @@ For a translation is just a copy of the whole table below (with name and transla
 | DialogLabelNew | New File to Extract |  | Dialog label; Should be quite short |
 | DialogLabelSize | Size: |  | Dialog label; Should be quite short |
 | DialogLoadFailure | The file could not be loaded.\n{0}\nError Message: {1} |  | Dialog Message; {0} and {1} are mandatory to be incorporated |
-| DialogLoadFilter | All Office Formats\|*.docx;*.dotx;*.docm;*.dotm;*.xlsx;*.xlsm;*.xlsb;*.xltx;*.xltm;*.pptx;*.pptm;*.potx;*.potm;*.ppsx;*.ppsm\|Word documents\|*.docx;*.dotx;*.docm;*.dotm\|Excel documents\|*.xlsx;*.xlsm;*.xlsb;*.xltx;*.xltm\|PowerPoint documents<\|*.pptx;*.pptm;*.potx;*.potm;*.ppsx;*.ppsm\|Common Archive Formats\|*.zip;*.7z;*.rar;*.bzip2,*.gz;*.tar;*.cab;*.chm;*.lzh;*.iso\|All files\|*.* |  | File filter; The structure must not be changed! Only "All Office Formats", "Word Documents", "Excel Documents", "Power Point Documents" and "All files" may be localized |
+| DialogLoadFilter | All Office Formats\|\*.docx;\*.dotx;\*.docm;\*.dotm;\*.xlsx;\*.xlsm;\*.xlsb;\*.xltx;\*.xltm;\*.pptx;\*.pptm;\*.potx;\*.potm;\*.ppsx;\*.ppsm\|Word documents\|\*.docx;\*.dotx;\*.docm;\*.dotm\|Excel documents\|\*.xlsx;\*.xlsm;\*.xlsb;\*.xltx;\*.xltm\|PowerPoint documents\|\*.pptx;\*.pptm;\*.potx;\*.potm;\*.ppsx;\*.ppsm\|Common Archive Formats\|\*.zip;\*.7z;\*.rar;\*.bzip2,\*.gz;\*.tar;\*.cab;\*.chm;\*.lzh;\*.iso\|All files\|\*.\* |  | File filter; The structure must not be changed! Only "All Office Formats", "Word Documents", "Excel Documents", "Power Point Documents" and "All files" may be localized |
 | DialogLoadTitle | Select Office Document... |  | Dialog Title |
 | DialogMissingChangelog | The change log '{0}' was not found. |  | Dialog Message; {0} is mandatory to be incorporated |
 | DialogMissingChangelogTitle | Changelog not found |  | Dialog Title |
@@ -57,7 +57,7 @@ For a translation is just a copy of the whole table below (with name and transla
 | DialogSaveCurrentTitle | Save current File as... |  | Dialog Title |
 | DialogSaveErrors | Not all files were extracted |  | Dialog Message |
 | DialogSaveFailure | The file could not be saved |  | Dialog Message |
-| DialogSaveFilter | All files|*.* |  | File filter; The structure must not be changed! Only "All files" may be localized |
+| DialogSaveFilter | All files\|\*.\* |  | File filter; The structure must not be changed! Only "All files" may be localized |
 | DialogSaveSelectedTitle | Select a Folder to save the selected Files... |  | Dialog Title |
 | DialogUnexpectedError | There was an unexpected error during the extraction: |  | Dialog Message |
 | DropAreaWatermark | Drop Document here |  | Watermakt text; Should be quite short |
