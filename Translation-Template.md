@@ -5,9 +5,13 @@ Please make sure that all texts with curly brackets (e.g. {1}) are also with the
 
 If you are a .NET developer, you can also create a copy of **Resources.resx** (in the Properties folder) for to translate the terms. Pull requests are welcome. Alternatively, a spreadsheet or text file with the translations can be attached in the issue.
 
+The console application [TranslationHelper](https://github.com/rabanti-github/Media-Extractor/tree/master/TranslationHelper) can also be used to export translation stings form the current application version.
+
 ***Please, don't hesitate to ask in the issue, if the context of a term is not clear***
 
-For a translation is just a copy of the whole table below (with name and translation column necessary) necessary:
+For a translation is just a copy of the whole table below (with name and translation column necessary) necessary.
+
+This table is also available as [Excel file](https://github.com/rabanti-github/Media-Extractor/blob/master/resources/translation/DefaultTranslationStrings.xlsx), as well as an [independent file](https://github.com/rabanti-github/Media-Extractor/blob/master/resources/translation/TranslationComments.xlsx) with comments, assigned to the keys / names (since comments are not available by code, calling items from a .resx file).
 
 |  Name (mandatory)  |  English Text  |  Translation  |  Area   |
 | --- | --- | --- | --- |
