@@ -50,6 +50,7 @@ For a translation is just a copy of the whole table below (with name and transla
 | DialogMissingChangelogTitle | Changelog not found |  | Dialog Title |
 | DialogMissingLicense | The license file '{0}' was not found. |  | Dialog Message; {0} is mandatory to be incorporated |
 | DialogMissingLicenseTitle | License could not be found |  | Dialog Title |
+| DialogMissingRecentFile | The file was not found:\n{0}\nShould the entry be removed from the recent file list? |  | Dialog Message; {0} is mandatory to be incorporated |
 | DialogMissingWebsite | The project website could not be loaded |  | Dialog Message |
 | DialogMissingWebsiteTitle | Project website not loaded |  | Dialog Title |
 | DialogRememberCheckbox | Remember Decision |  | Dialog Message |
@@ -59,10 +60,12 @@ For a translation is just a copy of the whole table below (with name and transla
 | DialogSaveFailure | The file could not be saved |  | Dialog Message |
 | DialogSaveFilter | All files\|\*.\* |  | File filter; The structure must not be changed! Only "All files" may be localized |
 | DialogSaveSelectedTitle | Select a Folder to save the selected Files... |  | Dialog Title |
+| DialogSizeWarning | The preview of a large file (> {0}) is attempted.\nThis process may take a long time.\nShall the preview be created? |  | Dialog Message; {0} is mandatory to be incorporated |
+| DialogSizeWarningTitle | Attempt to preview a large File... |  | Dialog Title |
 | DialogUnexpectedError | There was an unexpected error during the extraction: |  | Dialog Message |
 | DropAreaWatermark | Drop Document here |  | Watermakt text; Should be quite short |
-| LabelListview | Embedded Files |  | Label in the  main window |
-| LabelPreview | Preview |  | Label in the  main window |
+| LabelListview | Embedded Files |  | Label in the main window |
+| LabelPreview | Preview |  | Label in the main window |
 | ListViewColumnExtension | Ext. |  | Listview header; Sould be quite short |
 | ListViewColumnName | Filename (Embedded) |  | Listview header; Sould be quite short |
 | ListViewColumnPath | Relative Path |  | Listview header; Sould be quite short |
@@ -74,13 +77,17 @@ For a translation is just a copy of the whole table below (with name and transla
 | MenuAppearanceLanguageEnglish | English |  | Menu entry |
 | MenuAppearanceLanguageGerman | Deutsch (German) |  | Menu entry |
 | MenuDocument | Document |  | Menu entry |
+| MenuDocumentGenerictextPreview | Text Preview on unknown File Formats |  | Menu entry |
+| MenuDocumentSizeWarning | Show Warning for Prview of large Files |  | Menu entry |
 | MenuDocumentKeepStructure | Keep Folder Structure when Extracting |  | Menu entry |
 | MenuDocumentOpenExplorer | Show in Explorer after Extracting |  | Menu entry |
-| MenuDocumentShowImages | Show Embedded Image Files |  | Menu entry |
-| MenuDocumentShowOther | Show Other Embedded Files |  | Menu entry |
+| MenuDocumentShowImages | Show embedded Image Files |  | Menu entry |
+| MenuDocumentShowOther | Show other embedded Files |  | Menu entry |
 | MenuFile | File |  | Menu entry |
+| MenuFileClearRecent | Clear List |  | Menu entry |
 | MenuFileOpen | Open Document |  | Menu entry |
 | MenuFileQuit | Quit |  | Menu entry |
+| MenuFileRecent | Recent Files |  | Menu entry |
 | MenuFileSaveAll | Save all Files |  | Menu entry |
 | MenuFileSaveSelected | Save selected File(s) |  | Menu entry |
 | MenuHelp | Help |  | Menu entry |
@@ -91,12 +98,14 @@ For a translation is just a copy of the whole table below (with name and transla
 | StatusEmbeddedLoaded | {0} loaded |  | Status meassge; {0} is mandatory to be incorporated |
 | StatusLoaded | File loaded: {0} |  | Status meassge; {0} is mandatory to be incorporated |
 | StatusLoadEmbeddedImageFailure | Embedded file could not be loaded: {0} |  | Status meassge; {0} is mandatory to be incorporated |
+| StatusLoadEmbeddedImageFallback | The preview image for '{0}' could not be loaded. Displaying as text |  | Status meassge; {0} is mandatory to be incorporated |
+| StatusLoadEmbeddedOtherFallback | The preview for '{0}' could not be loaded. Displaying as text |  | Status meassge; {0} is mandatory to be incorporated |
 | StatusLoadEmbeddedOtherFailure | Preview not possible for {0} |  | Status meassge; {0} is mandatory to be incorporated |
 | StatusLoadEmbeddedTextFailure | Text / XML file could not be loaded: {0} |  | Status message |
 | StatusLoadFailure | The file could not be loaded |  | Status message |
 | StatusLoading | Loading file... Please wait |  | Status message |
 | StatusLoadingEmbedded | Loading embedded file... Please wait |  | Status message |
-| StatusNotLoaded | The file could not be loaded (no supported format) |  | Status message |
+| StatusPreviewSkipped | The preview of '{0}' was skipped (file too large) |  | Status message |
 | StatusReady | Ready |  | Status message |
 | StatusSaveCanceled | The save process was canceled |  | Status message |
 | StatusSaveErrorSummary | {0} files extracted ({1} overwritten, {2} renamed), {3} skipped, {4} not extracted (errors) |  | Status meassge; {0} to {4} are mandatory to be incorporated |
