@@ -13,7 +13,7 @@ For a translation is just a copy of the whole table below (with name and transla
 
 This table is also available as [Excel file](https://github.com/rabanti-github/Media-Extractor/blob/master/resources/translation/DefaultTranslationStrings.xlsx), as well as an [independent file](https://github.com/rabanti-github/Media-Extractor/blob/master/resources/translation/TranslationComments.xlsx) with comments, assigned to the keys / names (since comments are not available by code, calling items from a .resx file).
 
-|  Name (mandatory)  |  English Text  |  Translation  |  Area   |
+|  Name (mandatory)  |  Default Text  |  Translation  |  Comment  |
 | --- | --- | --- | --- |
 | AboutAuthor | Author |  | Label in the about dialog; Should be quite short |
 | AboutCloseButton | Close |  | Label in the about dialog; Should be quite short |
@@ -79,7 +79,8 @@ This table is also available as [Excel file](https://github.com/rabanti-github/M
 | MenuAppearanceLanguage | Language |  | Menu entry |
 | MenuAppearanceLanguageDefault | System Language (Default) |  | Menu entry |
 | MenuAppearanceLanguageEnglish | English |  | Menu entry |
-| MenuAppearanceLanguageGerman | Deutsch (German) |  | Menu entry |
+| MenuAppearanceLanguageGerman | German (Deutsch) |  | Menu entry |
+| MenuAppearanceLanguageFrench | French (Français) |  | Menu entry |
 | MenuDocument | Document |  | Menu entry |
 | MenuDocumentGenerictextPreview | Text Preview on unknown File Formats |  | Menu entry |
 | MenuDocumentSizeWarning | Show Warning for Prview of large Files |  | Menu entry |
@@ -127,6 +128,7 @@ This table is also available as [Excel file](https://github.com/rabanti-github/M
 | TextSaveError | The path '{0}' could not be opened |  | Intermediate text (may be used in various places); {0} is mandatory to be incorporated |
 | TextSkippedMultipleFiles | {0} files were skipped. |  | Intermediate text (may be used in various places); {0} is mandatory to be incorporated |
 | TextSkippedOneFile | One file was skipped. |  | Intermediate text (may be used in various places) |
+
 
 
 
