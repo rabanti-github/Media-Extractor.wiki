@@ -81,6 +81,7 @@ This table is also available as [Excel file](https://github.com/rabanti-github/M
 | MenuAppearanceLanguageEnglish | English |  | Menu entry |
 | MenuAppearanceLanguageGerman | German (Deutsch) |  | Menu entry |
 | MenuAppearanceLanguageFrench | French (Français) |  | Menu entry |
+| MenuAppearanceLanguageSpanish | Spanish (Español) |  | Menu entry |
 | MenuDocument | Document |  | Menu entry |
 | MenuDocumentGenerictextPreview | Text Preview on unknown File Formats |  | Menu entry |
 | MenuDocumentSizeWarning | Show Warning for Prview of large Files |  | Menu entry |
